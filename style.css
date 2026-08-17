@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    background: #05070a;
+    color: #00ff88;
+    font-family: monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.terminal{
+    width: 500px;
+    padding: 20px;
+    border: 1px solid #00ff8855;
+    box-shadow: rgb(0,0,0,0);
+
+}
+
+.line{
+    margin: 5px 0;
+    opacity: .9;
+}
+
+.time{
+    font: 50px;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #00ff88;
+
+}
+
+button{
+    background: transparent;
+    border: 1px solid #00ff88;
+    color: #00ff88;
+
+}
+
+button:hover{
+    background-color: #00ff88;
+    color: #000;
+}
+
+.lock{
+    position: fixed;
+    inset: 0;
+    background: rgb(0,0,0,.85);
+    display: none;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    color: #00ff88;
+    font-size: 22px;
+
+}
+
+.glitch {
+    animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 2px 0 red, -2px blue; }
+    50% { text-shadow: -2px 0 red, -2px blue; }
+    100% { text-shadow: 2px 0 red, -2px blue; }
+}
